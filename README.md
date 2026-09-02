@@ -1,6 +1,6 @@
 # Wallpapers-AkiraDev
 
-Bem-vindo ao repositório **Wallpapers-AkiraDev**! Este repositório é uma coleção de wallpapers criados por mim, AkiraDev. Aqui você encontrará wallpapers em diversas resoluções, perfeitos para personalizar seu desktop ou dispositivo móvel.
+Bem-vindo! Este repositório é uma coleção de wallpapers criados por mim, AkiraDev. Aqui você encontrará wallpapers em diversas resoluções, perfeitos para personalizar seu desktop ou dispositivo móvel.
 
 ## Resoluções Disponíveis
 
@@ -32,6 +32,6 @@ Atualmente, este repositório é apenas para uso pessoal. No entanto, se você t
 
 ## Contato
 
-Para mais informações, você pode me encontrar no Discord: [AkiraDev](https://discord.com/invite/BcHmshGDKt).
+Para mais informações, você pode me encontrar no Discord: [AkiraDev](https://discord.com/invite/dcFuNhcjbC).
 
-Obrigado por visitar o repositório **Wallpapers-AkiraDev**! Aproveite os wallpapers!
+Obrigado por visitar o repositório! Aproveite os wallpapers!
